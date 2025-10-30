@@ -1,0 +1,33 @@
+{
+  "": {
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/master.swiftdeps"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/checkouts/PartialJSONDecoder/Sources/PartialJSONDecoder/AsyncPartialJSONSequence.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/AsyncPartialJSONSequence.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/AsyncPartialJSONSequence.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/AsyncPartialJSONSequence~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/AsyncPartialJSONSequence.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/AsyncPartialJSONSequence.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/checkouts/PartialJSONDecoder/Sources/PartialJSONDecoder/AsyncSequence+PartialJSON.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/AsyncSequence+PartialJSON.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/AsyncSequence+PartialJSON.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/AsyncSequence+PartialJSON~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/AsyncSequence+PartialJSON.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/AsyncSequence+PartialJSON.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/checkouts/PartialJSONDecoder/Sources/PartialJSONDecoder/JSONCompleter.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/JSONCompleter.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/JSONCompleter.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/JSONCompleter~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/JSONCompleter.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/JSONCompleter.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/checkouts/PartialJSONDecoder/Sources/PartialJSONDecoder/PartialJSONDecoder.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/PartialJSONDecoder.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/PartialJSONDecoder.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/PartialJSONDecoder~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/PartialJSONDecoder.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/PartialJSONDecoder.build/PartialJSONDecoder.dia"
+  }
+}

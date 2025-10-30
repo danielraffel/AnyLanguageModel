@@ -1,0 +1,3 @@
+module SwiftSyntaxMacrosGenericTestSupport {
+    header "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/SwiftSyntaxMacrosGenericTestSupport.build/include/SwiftSyntaxMacrosGenericTestSupport-Swift.h"
+}

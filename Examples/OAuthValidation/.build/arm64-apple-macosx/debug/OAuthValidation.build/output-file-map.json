@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/OAuthValidation.build/master.swiftdeps"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/Sources/main.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/OAuthValidation.build/main.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/OAuthValidation.build/main.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/OAuthValidation.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/OAuthValidation.build/main.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/OAuthValidation.build/main.dia"
+  }
+}

@@ -189,6 +189,44 @@ Supports both
 [Chat Completions](https://platform.openai.com/docs/api-reference/chat) and
 [Responses](https://platform.openai.com/docs/api-reference/responses) APIs:
 
+#### OAuth Authentication (Recommended)
+
+For the best developer experience, use OAuth to authenticate:
+
+```swift
+// First time: opens browser for authorization
+let model = try await OpenAILanguageModel.withOAuth(
+    model: "gpt-4o-mini"
+)
+
+let session = LanguageModelSession(model: model)
+let response = try await session.respond {
+    Prompt("Write a haiku about Swift")
+}
+
+// Subsequent calls: uses cached token from keychain
+let model = try await OpenAILanguageModel.withOAuth(
+    model: "gpt-4o-mini"
+)
+```
+
+**Benefits:**
+- ✅ No API keys in code or environment variables
+- ✅ Tokens stored securely in system keychain
+- ✅ Automatic token caching and reuse
+- ✅ Supports refresh tokens for extended access
+- ✅ Works across debug/release builds
+
+**How it works:**
+1. First run opens browser for authorization at auth.openai.com
+2. Local server captures OAuth callback (port 1455)
+3. Access token stored in system keychain
+4. Subsequent runs use cached token automatically
+
+#### API Key Authentication
+
+The traditional approach continues to work:
+
 ```swift
 let model = OpenAILanguageModel(
     apiKey: ProcessInfo.processInfo.environment["OPENAI_API_KEY"]!,
@@ -205,7 +243,7 @@ For structured outputs, use the Responses API:
 
 ```swift
 let model = OpenAILanguageModel(
-    apiKey: apiKey,
+    apiKey: ProcessInfo.processInfo.environment["OPENAI_API_KEY"]!,
     model: "gpt-4o-mini",
     useResponsesAPI: true
 )
@@ -214,6 +252,44 @@ let model = OpenAILanguageModel(
 ### Anthropic
 
 Uses the [Messages API](https://docs.claude.com/en/api/messages) with Claude models:
+
+#### OAuth Authentication (Recommended)
+
+For the best developer experience, use OAuth to authenticate:
+
+```swift
+// First time: opens browser for authorization
+let model = try await AnthropicLanguageModel.withOAuth(
+    model: "claude-sonnet-4-5-20250929"
+)
+
+let session = LanguageModelSession(model: model, tools: [WeatherTool()])
+let response = try await session.respond {
+    Prompt("What's the weather like in San Francisco?")
+}
+
+// Subsequent calls: uses cached token from keychain
+let model = try await AnthropicLanguageModel.withOAuth(
+    model: "claude-sonnet-4-5-20250929"
+)
+```
+
+**Benefits:**
+- ✅ No API keys in code or environment variables
+- ✅ Tokens stored securely in system keychain
+- ✅ Automatic token caching and reuse
+- ✅ Organization-scoped access
+- ✅ Works across debug/release builds
+
+**How it works:**
+1. First run opens browser for authorization at claude.ai
+2. Local server captures OAuth callback (port 52819)
+3. Access token stored in system keychain
+4. Subsequent runs use cached token automatically
+
+#### API Key Authentication
+
+The traditional approach continues to work:
 
 ```swift
 let model = AnthropicLanguageModel(

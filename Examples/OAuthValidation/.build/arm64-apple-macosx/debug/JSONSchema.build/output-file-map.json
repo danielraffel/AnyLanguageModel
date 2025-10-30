@@ -1,0 +1,19 @@
+{
+  "": {
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/JSONSchema.build/master.swiftdeps"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/checkouts/JSONSchema/Sources/JSONSchema/JSONSchema.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/JSONSchema.build/JSONSchema.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/JSONSchema.build/JSONSchema.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/JSONSchema.build/JSONSchema~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/JSONSchema.build/JSONSchema.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/JSONSchema.build/JSONSchema.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/checkouts/JSONSchema/Sources/JSONSchema/JSONValue.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/JSONSchema.build/JSONValue.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/JSONSchema.build/JSONValue.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/JSONSchema.build/JSONValue~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/JSONSchema.build/JSONValue.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/JSONSchema.build/JSONValue.dia"
+  }
+}

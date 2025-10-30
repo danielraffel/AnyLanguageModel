@@ -1,0 +1,257 @@
+{
+  "": {
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/master.swiftdeps"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Auth/KeychainStore.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/KeychainStore.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/KeychainStore.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/KeychainStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/KeychainStore.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/KeychainStore.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Auth/LocalOAuthServer.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LocalOAuthServer.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LocalOAuthServer.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LocalOAuthServer~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LocalOAuthServer.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LocalOAuthServer.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Auth/Logger.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Logger.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Logger.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Logger~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Logger.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Logger.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Auth/OAuthHandler.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OAuthHandler.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OAuthHandler.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OAuthHandler~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OAuthHandler.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OAuthHandler.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Auth/OAuthModels.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OAuthModels.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OAuthModels.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OAuthModels~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OAuthModels.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OAuthModels.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Auth/PKCEHelper.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/PKCEHelper.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/PKCEHelper.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/PKCEHelper~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/PKCEHelper.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/PKCEHelper.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Auth/ProviderOAuthConfig.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ProviderOAuthConfig.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ProviderOAuthConfig.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ProviderOAuthConfig~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ProviderOAuthConfig.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ProviderOAuthConfig.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Availability.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Availability.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Availability.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Availability~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Availability.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Availability.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/ConvertibleFromGeneratedContent.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ConvertibleFromGeneratedContent.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ConvertibleFromGeneratedContent.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ConvertibleFromGeneratedContent~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ConvertibleFromGeneratedContent.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ConvertibleFromGeneratedContent.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/ConvertibleToGeneratedContent.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ConvertibleToGeneratedContent.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ConvertibleToGeneratedContent.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ConvertibleToGeneratedContent~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ConvertibleToGeneratedContent.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/ConvertibleToGeneratedContent.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/DynamicGenerationSchema.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/DynamicGenerationSchema.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/DynamicGenerationSchema.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/DynamicGenerationSchema~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/DynamicGenerationSchema.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/DynamicGenerationSchema.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Extensions/JSONDecoder+Extensions.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/JSONDecoder+Extensions.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/JSONDecoder+Extensions.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/JSONDecoder+Extensions~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/JSONDecoder+Extensions.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/JSONDecoder+Extensions.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Extensions/URLSession+Extensions.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/URLSession+Extensions.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/URLSession+Extensions.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/URLSession+Extensions~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/URLSession+Extensions.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/URLSession+Extensions.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Generable.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Generable.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Generable.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Generable~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Generable.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Generable.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/GeneratedContent.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GeneratedContent.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GeneratedContent.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GeneratedContent~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GeneratedContent.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GeneratedContent.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/GenerationGuide.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationGuide.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationGuide.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationGuide~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationGuide.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationGuide.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/GenerationID.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationID.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationID.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationID~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationID.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationID.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/GenerationOptions.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationOptions.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationOptions.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationOptions~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationOptions.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationOptions.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/GenerationSchema.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationSchema.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationSchema.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationSchema~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationSchema.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/GenerationSchema.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Instructions.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Instructions.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Instructions.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Instructions~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Instructions.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Instructions.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/LanguageModel.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModel.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModel.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModel.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModel.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/LanguageModelFeedback.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModelFeedback.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModelFeedback.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModelFeedback~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModelFeedback.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModelFeedback.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/LanguageModelSession.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModelSession.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModelSession.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModelSession~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModelSession.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LanguageModelSession.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Models/AnthropicLanguageModel+OAuth.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/AnthropicLanguageModel+OAuth.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/AnthropicLanguageModel+OAuth.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/AnthropicLanguageModel+OAuth~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/AnthropicLanguageModel+OAuth.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/AnthropicLanguageModel+OAuth.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Models/AnthropicLanguageModel.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/AnthropicLanguageModel.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/AnthropicLanguageModel.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/AnthropicLanguageModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/AnthropicLanguageModel.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/AnthropicLanguageModel.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Models/CoreMLLanguageModel.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/CoreMLLanguageModel.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/CoreMLLanguageModel.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/CoreMLLanguageModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/CoreMLLanguageModel.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/CoreMLLanguageModel.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Models/LlamaLanguageModel.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LlamaLanguageModel.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LlamaLanguageModel.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LlamaLanguageModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LlamaLanguageModel.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/LlamaLanguageModel.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Models/MLXLanguageModel.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/MLXLanguageModel.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/MLXLanguageModel.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/MLXLanguageModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/MLXLanguageModel.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/MLXLanguageModel.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Models/OllamaLanguageModel.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OllamaLanguageModel.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OllamaLanguageModel.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OllamaLanguageModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OllamaLanguageModel.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OllamaLanguageModel.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Models/OpenAILanguageModel+OAuth.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OpenAILanguageModel+OAuth.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OpenAILanguageModel+OAuth.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OpenAILanguageModel+OAuth~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OpenAILanguageModel+OAuth.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OpenAILanguageModel+OAuth.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Models/OpenAILanguageModel.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OpenAILanguageModel.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OpenAILanguageModel.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OpenAILanguageModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OpenAILanguageModel.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/OpenAILanguageModel.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Models/SystemLanguageModel.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/SystemLanguageModel.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/SystemLanguageModel.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/SystemLanguageModel~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/SystemLanguageModel.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/SystemLanguageModel.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Prompt.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Prompt.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Prompt.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Prompt~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Prompt.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Prompt.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/SendableMetatype.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/SendableMetatype.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/SendableMetatype.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/SendableMetatype~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/SendableMetatype.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/SendableMetatype.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Tool.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Tool.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Tool.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Tool~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Tool.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Tool.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModel/Transcript.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Transcript.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Transcript.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Transcript~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Transcript.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModel.build/Transcript.dia"
+  }
+}

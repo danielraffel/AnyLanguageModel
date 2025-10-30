@@ -1,0 +1,26 @@
+{
+  "": {
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/master.swiftdeps"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModelMacros/GenerableMacro.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/GenerableMacro.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/GenerableMacro.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/GenerableMacro~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/GenerableMacro.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/GenerableMacro.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModelMacros/GuideMacro.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/GuideMacro.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/GuideMacro.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/GuideMacro~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/GuideMacro.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/GuideMacro.dia"
+  },
+  "/Users/danielraffel/Code/AnyLanguageModel/Sources/AnyLanguageModelMacros/Plugin.swift": {
+    "dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/Plugin.d",
+    "object": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/Plugin.swift.o",
+    "swiftmodule": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/Plugin~partial.swiftmodule",
+    "swift-dependencies": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/Plugin.swiftdeps",
+    "diagnostics": "/Users/danielraffel/Code/AnyLanguageModel/Examples/OAuthValidation/.build/arm64-apple-macosx/debug/AnyLanguageModelMacros-tool.build/Plugin.dia"
+  }
+}
