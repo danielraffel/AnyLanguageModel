@@ -1,0 +1,68 @@
+# MCP (Model Context Protocol) Server Configuration
+#
+# Define external MCP servers that agents can use for context fetching.
+# Tokens are expanded from environment variables using ${VAR_NAME} syntax.
+
+servers:
+  # GitHub MCP Server
+  - name: github
+    url: http://localhost:8001
+    auth: ${GITHUB_TOKEN}
+    timeout: 30
+    metadata:
+      description: GitHub API context provider
+      capabilities:
+        - pull_requests
+        - issues
+        - repositories
+        - code_search
+
+  # Linear MCP Server
+  - name: linear
+    url: http://localhost:8002
+    auth: ${LINEAR_API_KEY}
+    timeout: 30
+    metadata:
+      description: Linear project management context
+      capabilities:
+        - issues
+        - projects
+        - teams
+        - cycles
+
+  # Slack MCP Server
+  - name: slack
+    url: http://localhost:8003
+    auth: ${SLACK_BOT_TOKEN}
+    timeout: 30
+    metadata:
+      description: Slack workspace context
+      capabilities:
+        - messages
+        - channels
+        - users
+        - threads
+
+  # Search MCP Server (for research agent)
+  - name: search
+    url: http://localhost:8004
+    auth: ${SEARCH_API_KEY}
+    timeout: 45
+    metadata:
+      description: Web search and scraping
+      capabilities:
+        - web_search
+        - page_scraping
+        - summarization
+
+  # ArXiv MCP Server
+  - name: arxiv
+    url: http://localhost:8005
+    auth: null  # No auth required for ArXiv
+    timeout: 60
+    metadata:
+      description: ArXiv academic paper search
+      capabilities:
+        - paper_search
+        - pdf_download
+        - citation_lookup
