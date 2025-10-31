@@ -13,7 +13,7 @@ struct SettingsView: View {
                     HStack {
                         Text("Port:")
                             .frame(width: 80, alignment: .leading)
-                        TextField("3000", value: $settings.port, format: .number)
+                        TextField("3000", value: $settings.port, format: .number.grouping(.never))
                             .textFieldStyle(.roundedBorder)
                             .frame(width: 80)
                         Text("(current: \(settings.port))")
