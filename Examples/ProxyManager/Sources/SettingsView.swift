@@ -16,7 +16,7 @@ struct SettingsView: View {
                         TextField("3000", value: $settings.port, format: .number.grouping(.never))
                             .textFieldStyle(.roundedBorder)
                             .frame(width: 80)
-                        Text("(current: \(settings.port))")
+                        Text("(current: \(settings.port.formatted(.number.grouping(.never))))")
                             .foregroundColor(.secondary)
                             .font(.callout)
                     }
