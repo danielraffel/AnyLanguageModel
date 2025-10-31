@@ -10,6 +10,8 @@ targets:
     platform: macOS
     sources:
       - Sources
+    resources:
+      - proxy
     settings:
       base:
         PRODUCT_NAME: ProxyManager

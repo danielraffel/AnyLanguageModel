@@ -29,12 +29,20 @@ class ProxyProcess {
     }
 
     init() {
-        // Path to the proxy directory
-        // The proxy lives at Examples/ProxyManager/proxy/ in the repo
         let homeDir = FileManager.default.homeDirectoryForCurrentUser.path
-        proxyPath = "\(homeDir)/Code/AnyLanguageModel/Examples/ProxyManager/proxy"
 
-        print("ProxyProcess init: proxy path = \(proxyPath)")
+        // Path to the proxy directory
+        // Try to find proxy in app bundle first, fallback to development location
+        if let bundlePath = Bundle.main.resourcePath,
+           FileManager.default.fileExists(atPath: "\(bundlePath)/proxy") {
+            // Running as bundled app - use proxy from app Resources
+            proxyPath = "\(bundlePath)/proxy"
+            print("ProxyProcess init: using bundled proxy at \(proxyPath)")
+        } else {
+            // Development mode - use proxy from repo
+            proxyPath = "\(homeDir)/Code/AnyLanguageModel/Examples/ProxyManager/proxy"
+            print("ProxyProcess init: using development proxy at \(proxyPath)")
+        }
 
         // Log file path
         let logsDir = "\(homeDir)/.proxy-manager/logs"
