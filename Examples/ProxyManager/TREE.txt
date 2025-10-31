@@ -1,0 +1,60 @@
+ProxyManager/
+│
+├── 📄 Configuration & Build
+│   ├── project.yml                 # XcodeGen configuration
+│   ├── Makefile                    # Development commands
+│   ├── build.sh                    # Build automation script
+│   └── .gitignore                  # Git ignore rules
+│
+├── 📚 Documentation
+│   ├── README.md                   # Main documentation
+│   ├── QUICKSTART.md              # Quick start guide (3 steps)
+│   ├── INSTALLATION.md            # Complete installation guide
+│   ├── ARCHITECTURE.md            # Technical architecture
+│   ├── PROJECT_SUMMARY.md         # This overview
+│   └── TREE.txt                   # Project structure (this file)
+│
+├── 💻 Source Code (658 lines)
+│   ├── ProxyManagerApp.swift      # App entry point (30 lines)
+│   ├── MenuBarController.swift    # Menu bar UI & logic (259 lines)
+│   ├── ProxyProcess.swift         # Process management (251 lines)
+│   ├── ConnectionMonitor.swift    # Connection tracking (87 lines)
+│   └── Models/
+│       └── ConnectedApp.swift     # Data models (31 lines)
+│
+└── 🎨 Resources
+    └── Assets.xcassets/
+        ├── Contents.json
+        └── AppIcon.appiconset/
+            └── Contents.json      # macOS icon configuration
+
+Quick Commands:
+───────────────
+make install    # Install dependencies (uv, xcodegen)
+make build      # Generate project and build
+make run        # Build and launch app
+make open       # Open in Xcode
+make logs       # View proxy logs
+make clean      # Clean build artifacts
+make help       # Show all commands
+
+Features:
+─────────
+✅ Start/Stop/Restart proxy server
+✅ Display local & Tailscale URLs (click to copy)
+✅ Monitor connected apps in real-time
+✅ Visual status indicators (green/gray/red)
+✅ Access logs and settings from menu
+✅ Comprehensive error handling
+✅ Auto-start proxy on launch
+
+Integration:
+────────────
+• Executes: uv run python -m src.proxy_server
+• Polls: http://localhost:3000/connections/list
+• Logs to: ~/.proxy-manager/logs/proxy.log
+• Expects: ~/ai-gateway/proxy (Python server)
+
+Build Output:
+─────────────
+build/Release/ProxyManager.app    # Compiled app bundle

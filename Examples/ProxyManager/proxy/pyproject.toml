@@ -1,0 +1,41 @@
+[project]
+name = "claude-proxy-server"
+version = "0.1.0"
+description = "Python proxy server for Claude Agent Connection Framework"
+authors = [
+    {name = "Claude Agent Connection Framework"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "aiohttp>=3.9.0",
+    "python-dotenv>=1.0.0",
+    "aiosqlite>=0.19.0",
+    "chromadb>=0.4.0",
+    "pyyaml>=6.0",
+    "httpx>=0.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "pytest-cov>=4.1.0",
+    "pytest-mock>=3.11.0",
+    "pytest-aiohttp>=1.0.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "--cov=src --cov-report=term-missing --cov-report=html"
+
+[tool.coverage.run]
+omit = ["tests/*", "*/tests/*", "*/__pycache__/*", "examples/*"]
