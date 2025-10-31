@@ -29,18 +29,14 @@ class ProxyProcess {
     }
 
     init() {
-        // Path to the proxy directory (relative to app bundle or development location)
-        if let bundlePath = Bundle.main.resourcePath {
-            // Running as app - proxy is in bundle
-            proxyPath = "\(bundlePath)/proxy"
-        } else {
-            // Development - find proxy relative to this file
-            let homeDir = FileManager.default.homeDirectoryForCurrentUser.path
-            proxyPath = "\(homeDir)/Code/AnyLanguageModel/Examples/ProxyManager/proxy"
-        }
+        // Path to the proxy directory
+        // The proxy lives at Examples/ProxyManager/proxy/ in the repo
+        let homeDir = FileManager.default.homeDirectoryForCurrentUser.path
+        proxyPath = "\(homeDir)/Code/AnyLanguageModel/Examples/ProxyManager/proxy"
+
+        print("ProxyProcess init: proxy path = \(proxyPath)")
 
         // Log file path
-        let homeDir = FileManager.default.homeDirectoryForCurrentUser.path
         let logsDir = "\(homeDir)/.proxy-manager/logs"
         try? FileManager.default.createDirectory(atPath: logsDir, withIntermediateDirectories: true)
         logFilePath = "\(logsDir)/proxy.log"
