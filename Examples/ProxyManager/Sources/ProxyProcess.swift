@@ -23,15 +23,30 @@ class ProxyProcess {
     private let proxyPath: String
     let logFilePath: String
 
-    init() {
-        // Path to the proxy directory
+    private var pidFilePath: String {
         let homeDir = FileManager.default.homeDirectoryForCurrentUser.path
-        proxyPath = "\(homeDir)/ai-gateway/proxy"
+        return "\(homeDir)/.proxy-manager/proxy.pid"
+    }
+
+    init() {
+        // Path to the proxy directory (relative to app bundle or development location)
+        if let bundlePath = Bundle.main.resourcePath {
+            // Running as app - proxy is in bundle
+            proxyPath = "\(bundlePath)/proxy"
+        } else {
+            // Development - find proxy relative to this file
+            let homeDir = FileManager.default.homeDirectoryForCurrentUser.path
+            proxyPath = "\(homeDir)/Code/AnyLanguageModel/Examples/ProxyManager/proxy"
+        }
 
         // Log file path
+        let homeDir = FileManager.default.homeDirectoryForCurrentUser.path
         let logsDir = "\(homeDir)/.proxy-manager/logs"
         try? FileManager.default.createDirectory(atPath: logsDir, withIntermediateDirectories: true)
         logFilePath = "\(logsDir)/proxy.log"
+
+        // Clean up stale PID file on init
+        cleanupStalePID()
     }
 
     func start() {
@@ -110,6 +125,11 @@ class ProxyProcess {
             onStatusChange?(.running)
             print("Proxy process started")
 
+            // Save PID to file
+            if let pid = process?.processIdentifier {
+                savePID(pid)
+            }
+
             // Poll discovery endpoint to get URLs (more reliable than parsing stdout)
             pollDiscoveryEndpoint()
         } catch {
@@ -120,19 +140,38 @@ class ProxyProcess {
     }
 
     func stop() {
-        guard status == .running, let process = process else { return }
+        print("Stopping proxy...")
 
-        process.terminate()
+        // First try to stop via our process handle
+        if let process = process, process.isRunning {
+            print("Terminating proxy process (PID: \(process.processIdentifier))...")
+            process.terminate()
 
-        // Give it a moment to terminate gracefully
-        DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) { [weak self] in
-            if self?.process?.isRunning == true {
-                self?.process?.interrupt()
+            // Give it a moment to terminate gracefully
+            DispatchQueue.main.asyncAfter(deadline: .now() + 1.0) { [weak self] in
+                if let proc = self?.process, proc.isRunning {
+                    print("Force killing proxy process...")
+                    proc.interrupt()
+
+                    // If still running, use kill -9
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) { [weak self] in
+                        if let pid = self?.process?.processIdentifier, proc.isRunning {
+                            self?.forceKillPID(pid)
+                        }
+                    }
+                }
             }
         }
 
+        // Also kill any stale process from PID file
+        killProcessFromPIDFile()
+
+        // Remove PID file
+        removePIDFile()
+
         status = .stopped
         onStatusChange?(.stopped)
+        self.process = nil
     }
 
     func restart() {
@@ -264,6 +303,71 @@ class ProxyProcess {
         }
 
         return nil
+    }
+
+    // MARK: - PID Management
+
+    private func savePID(_ pid: Int32) {
+        let pidString = "\(pid)"
+        try? pidString.write(toFile: pidFilePath, atomically: true, encoding: .utf8)
+        print("Saved PID \(pid) to \(pidFilePath)")
+    }
+
+    private func removePIDFile() {
+        try? FileManager.default.removeItem(atPath: pidFilePath)
+        print("Removed PID file")
+    }
+
+    private func readPIDFromFile() -> Int32? {
+        guard let pidString = try? String(contentsOfFile: pidFilePath, encoding: .utf8),
+              let pid = Int32(pidString.trimmingCharacters(in: .whitespacesAndNewlines)) else {
+            return nil
+        }
+        return pid
+    }
+
+    private func isProcessRunning(_ pid: Int32) -> Bool {
+        // Check if process exists by sending signal 0
+        return kill(pid, 0) == 0
+    }
+
+    private func forceKillPID(_ pid: Int32) {
+        print("Force killing PID \(pid) with SIGKILL...")
+        kill(pid, SIGKILL)
+    }
+
+    private func killProcessFromPIDFile() {
+        guard let pid = readPIDFromFile() else {
+            print("No PID file found")
+            return
+        }
+
+        if isProcessRunning(pid) {
+            print("Found running process with PID \(pid), killing it...")
+            forceKillPID(pid)
+
+            // Wait a bit and verify it's dead
+            usleep(500_000) // 0.5 seconds
+            if isProcessRunning(pid) {
+                print("Warning: Process \(pid) still running after SIGKILL")
+            } else {
+                print("Successfully killed process \(pid)")
+            }
+        } else {
+            print("PID \(pid) is not running")
+        }
+    }
+
+    private func cleanupStalePID() {
+        guard let pid = readPIDFromFile() else { return }
+
+        if isProcessRunning(pid) {
+            print("Found stale proxy process (PID: \(pid)), killing it...")
+            forceKillPID(pid)
+            usleep(500_000) // 0.5 seconds
+        }
+
+        removePIDFile()
     }
 }
 
