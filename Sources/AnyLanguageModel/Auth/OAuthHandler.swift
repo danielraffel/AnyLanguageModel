@@ -74,7 +74,7 @@ public class OAuthHandler: NSObject {
                                 self.logger.error("State mismatch: expected \(self.state ?? "nil"), got \(receivedState)")
 
                                 self.isOAuthCompleted = true
-                                self.authSession?.cancel()
+                                // Don't call cancel() - let session complete naturally
                                 self.authSession = nil
 
                                 Task { await server.stop() }
@@ -95,7 +95,8 @@ public class OAuthHandler: NSObject {
                                     await MainActor.run {
                                         self.logger.info("OAuth successful - dismissing browser")
                                         self.isOAuthCompleted = true
-                                        self.authSession?.cancel()
+                                        // Don't call cancel() - it triggers the completion handler which causes crash
+                                        // Just set to nil and let the session complete naturally
                                         self.authSession = nil
                                     }
 
@@ -104,7 +105,7 @@ public class OAuthHandler: NSObject {
                                 } catch {
                                     await MainActor.run {
                                         self.isOAuthCompleted = true
-                                        self.authSession?.cancel()
+                                        // Don't call cancel() - let session complete naturally
                                         self.authSession = nil
                                     }
                                     Task { await server.stop() }
