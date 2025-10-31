@@ -133,24 +133,29 @@ public class OAuthHandler: NSObject {
                 authSession = ASWebAuthenticationSession(
                     url: authURL,
                     callbackURLScheme: config.callbackScheme
-                ) { _, error in
-                    // We use LocalOAuthServer to handle the callback
-                    // Only handle errors if OAuth hasn't already completed
-                    guard !self.isOAuthCompleted else {
-                        self.logger.debug("ASWebAuthenticationSession callback ignored - OAuth already completed")
-                        return
-                    }
+                ) { [weak self] _, error in
+                    guard let self = self else { return }
 
-                    if let error = error {
-                        if (error as NSError).code == ASWebAuthenticationSessionError.canceledLogin.rawValue {
-                            self.logger.info("User canceled OAuth login")
-                            self.isOAuthCompleted = true
+                    // Must run on main actor since ASWebAuthenticationSession callbacks can be on any thread
+                    Task { @MainActor in
+                        // We use LocalOAuthServer to handle the callback
+                        // Only handle errors if OAuth hasn't already completed
+                        guard !self.isOAuthCompleted else {
+                            self.logger.debug("ASWebAuthenticationSession callback ignored - OAuth already completed")
+                            return
+                        }
 
-                            Task {
-                                await server.stop()
+                        if let error = error {
+                            if (error as NSError).code == ASWebAuthenticationSessionError.canceledLogin.rawValue {
+                                self.logger.info("User canceled OAuth login")
+                                self.isOAuthCompleted = true
+
+                                Task {
+                                    await server.stop()
+                                }
+
+                                self.continuation?.resume(throwing: OAuthError.cancelled)
                             }
-
-                            self.continuation?.resume(throwing: OAuthError.cancelled)
                         }
                     }
                 }
